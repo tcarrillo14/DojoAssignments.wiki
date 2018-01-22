@@ -29,12 +29,17 @@ Data type refers to how the computer knows to classify information. To determine
 There are several general classifications for data we're interested in. Primitive data types are the basic building blocks of a language. Most languages have these in common. Here are the most common:
 
 Boolean Values - Assesses the truth value of something. It has only two values: True and False
+
 Numbers - Integers (whole numbers), floating point numbers (commonly known as decimal numbers), and complex numbers.
+
 Strings - A text literal. Most pages in the web work with strings quite often.
+
 Composite types are collections composed of the above primitive types.
 
 Tuples - A type of data that is immutable (can't be modified after its creation) and can hold a group of values. Tuples can contain mixed data types.
+
 Lists - A type of data that is mutable and can hold a group of values. Usually meant to store a collection of related data.
+
 Dictionaries - A group of key-value pairs. Dictionary elements are indexed by unique keys which are used to access values.
 We will cover these data types more in the following tabs.
 
